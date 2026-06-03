@@ -1,0 +1,41 @@
+Which animals have the following properties
+
+Vertebrate:
+setHasBackbone(YES_DEFAULT);// FIXED
+setHasTentacles(NO_DEFAULT);//FIXED
+
+Invertebrate:
+setHasBackbone(NO_DEFAULT);// FIXED
+                        
+WarmBlood:
+setHasShell(NO_DEFAULT);// FIXED
+setHasLimbs(YES_DEFAULT);//FIXED
+setHasRegHab(NO_DEFAULT);//FIXED
+
+ColdBlood:
+setHasWings(NO_DEFAULT);//FIXED
+
+Birds:
+setHasWings(YES_DEFAULT);//FIXED
+setHasFins(NO_DEFAULT);//FIXED
+setLayEggs(YES_DEFAULT);//FIXED
+
+Fish:
+setHasShell(NO_DEFAULT);// FIXED
+setHasLimbs(NO_DEFAULT);//FIXED
+setHasFins(YES_DEFAULT);//FIXED
+
+Amphibian:
+setHasShell(NO_DEFAULT);// FIXED
+setHasLimbs(YES_DEFAULT);//FIXED
+
+Joint:
+setHasShell(NO_DEFAULT);// FIXED
+setHasLimbs(YES_DEFAULT);//FIXED
+setHasTentacles(NO_DEFAULT);//FIXED
+setLayEggs(YES_DEFAULT);//FIXED
+
+NoJoint:
+setHasLimbs(NO_DEFAULT);//FIXED
+setHasWings(NO_DEFAULT);//FIXED
+setHasFins(NO_DEFAULT);//FIXED
